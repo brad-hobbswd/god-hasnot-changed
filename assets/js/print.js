@@ -1,0 +1,1 @@
+(()=>{const button=document.querySelector('.toolbar button');if(button){button.setAttribute('aria-label','Print this book or save as PDF');button.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();window.print()}})}})();
