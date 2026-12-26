@@ -1,0 +1,3 @@
+/* Dedicated print-page refinements. Core print typography and page rules remain in print.html. */
+@media screen{body{background:#e9e4da}.book{border-top:4px solid #a77b36}.toolbar{box-shadow:0 4px 18px #0002}.toolbar button:hover,.toolbar a:hover{background:#a77b36;color:#211f1a}}
+@media print{.toolbar{display:none!important}.book{box-shadow:none!important}}
