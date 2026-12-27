@@ -48,3 +48,52 @@ body.home{background:#f5f1e8;color:#28241f}
 .book-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
 .book-page .button-secondary{color:#55452e;border:1px solid #9c7b49}
 @media(max-width:760px){.home-banner img{max-height:none;width:100%;object-fit:contain}.book-display{grid-template-columns:1fr;gap:2.2rem}.book-cover{max-width:min(82vw,390px)}.book-details{text-align:center;margin:0 auto}.book-actions{justify-content:center}.book-details h1{font-size:clamp(2rem,9vw,3rem)}}
+
+
+/* Author page portrait and profile layout */
+.author-display{
+  display:grid;
+  grid-template-columns:minmax(220px,300px) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(2rem,5vw,4.5rem);
+  max-width:1040px;
+  margin:0 auto;
+  padding:clamp(1.5rem,4vw,3.5rem);
+  background:#fffdf8;
+  border:1px solid #ded5c5;
+  border-top:3px solid #a77b36;
+  box-shadow:0 18px 48px #2e251812;
+}
+.author-photo-wrap{
+  width:100%;
+  max-width:300px;
+  margin:0 auto;
+  padding:.55rem;
+  background:#f1e8d7;
+  border:1px solid #d8c39b;
+  box-shadow:0 12px 30px #2e251822;
+}
+.author-photo{
+  display:block;
+  width:100%;
+  height:360px;
+  max-height:45vh;
+  object-fit:cover;
+  object-position:center top;
+}
+.author-details{max-width:620px}
+.author-details h1{margin:.35rem 0 .6rem;font-size:clamp(2.2rem,5vw,3.8rem)}
+.author-details>p:not(.eyebrow):not(.book-subtitle){
+  color:#514a40;
+  font-size:1.04rem;
+  line-height:1.85;
+}
+.author-details .book-subtitle{margin:.3rem 0 1.5rem}
+@media(max-width:760px){
+  .author-display{grid-template-columns:1fr;gap:1.8rem;padding:1.35rem}
+  .author-photo-wrap{max-width:230px}
+  .author-photo{height:280px;max-height:none}
+  .author-details{text-align:center;margin:0 auto}
+  .author-details h1{font-size:clamp(2rem,8vw,2.8rem)}
+  .author-details .book-actions{justify-content:center}
+}
